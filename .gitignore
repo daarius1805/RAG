@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+venv/
+ragenv/
+.env/
+.env.*.bak
+
+# Local configuration / secrets
+.env
+
+# ChromaDB local vector store
+chroma_db/
+
+# Streamlit / app state
+.streamlit/
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp

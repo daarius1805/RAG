@@ -1,0 +1,5 @@
+Acme Robotics was founded in 2019 in Austin, Texas by engineers Maria Chen and Diego Ruiz.
+The company specializes in building small warehouse robots that help sort and move packages.
+Acme's flagship product is the RoboSorter 3000, which can process up to 1,200 packages per hour.
+As of 2026, Acme Robotics has 85 employees and operates in three warehouses across the United States.
+The company's mission is to make warehouse logistics faster and safer for human workers.

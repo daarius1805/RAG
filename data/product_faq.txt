@@ -1,0 +1,14 @@
+Q: What is the RoboSorter 3000?
+A: The RoboSorter 3000 is an autonomous robot that scans, sorts, and routes packages inside a warehouse using computer vision and a conveyor arm.
+
+Q: How much does the RoboSorter 3000 cost?
+A: The RoboSorter 3000 costs $45,000 per unit, with an optional maintenance plan for $2,500 per year.
+
+Q: How long does installation take?
+A: Installation typically takes 3 to 5 business days depending on warehouse size.
+
+Q: Does the RoboSorter 3000 require special flooring?
+A: No, it works on standard warehouse flooring but performs best on flat, non-slip surfaces.
+
+Q: What is the warranty period?
+A: All units come with a 2-year manufacturer warranty covering parts and labor.
